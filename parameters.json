@@ -1,0 +1,11 @@
+{
+  "vmName": {
+    "value": "myAzureVM"
+  },
+  "adminUsername": {
+    "value": "azureuser"
+  },
+  "adminPassword": {
+    "value": "StrongPassword123!"
+  }
+}
